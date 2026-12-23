@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: taiyounoiro/taiyounoiro-lookbook
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: looks
+    label: LOOKBOOK
+    label_singular: コーディネート
+    folder: content/looks
+    create: true
+    extension: json
+    format: json
+    slug: "{{slug}}"
+    fields:
+      - name: title
+        label: コーディネート名
+        widget: string
+
+      - name: image
+        label: コーディネート写真
+        widget: image
+
+      - name: date
+        label: 掲載日
+        widget: datetime
+        type: date
+        required: false
+
+      - name: items
+        label: 着用アイテム
+        widget: list
+        fields:
+          - name: name
+            label: 商品名
+            widget: string
+
+          - name: url
+            label: BASE商品URL
+            widget: string
+
+          - name: position_x
+            label: 横位置（0〜100）
+            widget: number
+            min: 0
+            max: 100
+
+          - name: position_y
+            label: 縦位置（0〜100）
+            widget: number
+            min: 0
+            max: 100
