@@ -32,6 +32,27 @@ collections:
         type: date
         required: false
 
+
       - name: items
         label: 着用アイテム
-        widget: hotspot-items
+        widget: list
+        fields:
+          - name: name
+            label: 商品名
+            widget: string
+
+          - name: url
+            label: BASE商品URL
+            widget: string
+
+          - name: position_x
+            label: 横位置（0〜100）
+            widget: number
+            min: 0
+            max: 100
+
+          - name: position_y
+            label: 縦位置（0〜100）
+            widget: number
+            min: 0
+            max: 100
