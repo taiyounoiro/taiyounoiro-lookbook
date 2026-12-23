@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f2e9">
+<title>LOOK 01 | taiyounoiro</title>
+<style>
+:root{
+  --paper:#f6f2e9; --ink:#4e4a40; --muted:#8b8578;
+  --line:#ded8ca; --accent:#8a9276;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:30px 22px 64px}
+header{display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:30px}
+.brand{font-size:13px;letter-spacing:.18em;text-decoration:none}
+.back{font-size:11px;letter-spacing:.12em;text-decoration:none;color:var(--muted)}
+.eyebrow{font-size:10px;letter-spacing:.22em;color:var(--muted);margin:0 0 8px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,6vw,54px);
+  letter-spacing:.04em;margin:0 0 10px}
+.intro{font-size:13px;line-height:1.9;color:var(--muted);margin:0 0 26px}
+.look{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.7fr);gap:34px;align-items:start}
+.photo-wrap{position:relative;width:100%;background:#e7e0d2;overflow:hidden}
+.photo{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+/* Hotspots are positioned with percentages so they scale with the photo. */
+.hotspot{position:absolute;display:block;border:1px solid rgba(255,255,255,.95);
+  background:rgba(255,255,255,.12);border-radius:50%;width:clamp(34px,5vw,48px);
+  aspect-ratio:1;transform:translate(-50%,-50%);text-decoration:none;
+  box-shadow:0 1px 8px #0002;transition:.2s}
+.hotspot:before{content:"";position:absolute;inset:9px;border-radius:50%;background:#fff}
+.hotspot:hover,.hotspot:focus-visible{background:rgba(255,255,255,.45);scale:1.12;outline:2px solid var(--accent)}
+.hotspot span{position:absolute;left:50%;top:calc(100% + 7px);transform:translateX(-50%);
+  white-space:nowrap;background:#fffdf8eF;padding:5px 8px;font-size:10px;letter-spacing:.06em}
+.hint{font-size:10px;color:var(--muted);letter-spacing:.08em;margin:10px 0 0}
+.side h2{font-family:Georgia,serif;font-size:22px;font-weight:400;margin:0 0 16px}
+.item{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;
+  padding:12px 0;border-top:1px solid var(--line);text-decoration:none}
+.thumb{width:76px;height:88px;object-fit:cover;background:#e7e0d2}
+.item-name{font-size:12px;line-height:1.6}
+.item-type{display:block;font-size:9px;letter-spacing:.12em;color:var(--muted);margin-bottom:3px}
+.arrow{font-size:18px;color:var(--muted)}
+.note{font-size:11px;line-height:1.8;color:var(--muted);margin-top:20px}
+footer{border-top:1px solid var(--line);margin-top:42px;padding-top:16px;
+  display:flex;justify-content:space-between;font-size:10px;letter-spacing:.12em;color:var(--muted)}
+@media(max-width:720px){
+ .wrap{padding:22px 16px 48px}
+ .look{grid-template-columns:1fr;gap:28px}
+ header{margin-bottom:24px}
+ .side{max-width:560px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="https://taiyounoiro.base.shop/">taiyounoiro</a>
+    <a class="back" href="https://taiyounoiro.base.shop/">BACK TO SHOP ↗</a>
+  </header>
+
+  <p class="eyebrow">STYLE JOURNAL / 01</p>
+  <h1>LOOK 01</h1>
+  <p class="intro">いつものスタイルに、少しだけ遊び心を。<br>写真の丸いマークをタップすると、着用アイテムをご覧いただけます。</p>
+
+  <main class="look">
+    <section>
+      <div class="photo-wrap">
+        <!-- TODO: 自分のコーディネート写真URLに差し替え -->
+        <img class="photo" src="images/look01.jpg"
+             alt="LOOK 01 コーディネート写真">
+        <!-- TODO: left/top は画像内の位置(%)。リンク先をBASEの商品URLに差し替え -->
+        <a class="hotspot" style="left:50%;top:36%" href="https://taiyounoiro.base.shop/" aria-label="ニットの商品ページ">
+          <span>KNIT</span></a>
+        <a class="hotspot" style="left:51%;top:59%" href="https://taiyounoiro.base.shop/" aria-label="スカートの商品ページ">
+          <span>SKIRT</span></a>
+        <a class="hotspot" style="left:37%;top:73%" href="https://taiyounoiro.base.shop/" aria-label="バッグの商品ページ">
+          <span>BAG</span></a>
+      </div>
+      <p class="hint">○ TAP THE ITEMS IN THE PHOTO</p>
+    </section>
+
+    <aside class="side">
+      <h2>Shop the look</h2>
+      <!-- 写真の丸印が分かりにくい場合に備えて、下にも商品リンクを掲載 -->
+      <a class="item" href="https://taiyounoiro.base.shop/">
+        <img class="thumb" src="https://placehold.co/160x190/e7e0d2/766f61?text=TOPS" alt="">
+        <span class="item-name"><span class="item-type">01 / TOPS</span>ケーブルニット</span><span class="arrow">↗</span>
+      </a>
+      <a class="item" href="https://taiyounoiro.base.shop/">
+        <img class="thumb" src="https://placehold.co/160x190/e7e0d2/766f61?text=BOTTOMS" alt="">
+        <span class="item-name"><span class="item-type">02 / BOTTOMS</span>コーデュロイスカート</span><span class="arrow">↗</span>
+      </a>
+      <a class="item" href="https://taiyounoiro.base.shop/">
+        <img class="thumb" src="https://placehold.co/160x190/e7e0d2/766f61?text=GOODS" alt="">
+        <span class="item-name"><span class="item-type">03 / GOODS</span>ハンドバッグ</span><span class="arrow">↗</span>
+      </a>
+      <p class="note">※商品が売り切れ・掲載終了になった場合は、リンク先を更新してください。</p>
+    </aside>
+  </main>
+
+  <footer><span>taiyounoiro</span><span>VINTAGE & SELECT CLOTHING</span></footer>
+</div>
+</body>
+</html>
