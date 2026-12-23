@@ -35,7 +35,6 @@ collections:
       - name: items
         label: 着用アイテム
         widget: hotspot-items
-        field_type: hotspot-items
           - name: name
             label: 商品名
             widget: string
